@@ -1,0 +1,3 @@
+﻿./alexnet/alexnet.pdparams
+./googlenet/googlenet.pdparams
+./lenet/lenet.pdparams
